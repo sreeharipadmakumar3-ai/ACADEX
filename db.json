@@ -1,0 +1,127 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Sreehari",
+      "email": "sree123@gmail.com",
+      "password": "sree666",
+      "role": "admin"
+    },
+    {
+      "id": "2",
+      "name": "John Teacher",
+      "email": "john@studly.com",
+      "password": "teacher123",
+      "role": "teacher",
+      "status": "active"
+    },
+    {
+      "id": "3",
+      "name": "Sarah Teacher",
+      "email": "sarah@studly.com",
+      "password": "teacher123",
+      "role": "teacher",
+      "status": "active"
+    },
+    {
+      "id": "4",
+      "name": "jiyo soman",
+      "email": "jiyo3@gmail.com",
+      "password": "jiyo567",
+      "role": "teacher",
+      "status": "active"
+    }
+  ],
+  "students": [
+    {
+      "id": "1",
+      "name": "Aarav Menon",
+      "email": "aarav@gmail.com",
+      "phone": "9876543210",
+      "course": "React",
+      "status": "active"
+    },
+    {
+      "id": "2",
+      "name": "Diya Nair",
+      "email": "diya@gmail.com",
+      "phone": "9876543211",
+      "course": "Node.js",
+      "status": "active"
+    },
+    {
+      "id": "3",
+      "name": "Rahul Kumar",
+      "email": "rahul@gmail.com",
+      "phone": "9876543212",
+      "course": "Python",
+      "status": "blocked"
+    },
+    {
+      "id": "4",
+      "name": "Ananya Sharma",
+      "email": "ananya@gmail.com",
+      "phone": "9876543213",
+      "course": "JavaScript",
+      "status": "active"
+    },
+    {
+      "id": "5",
+      "name": "Vishal Reddy",
+      "email": "vishal@gmail.com",
+      "phone": "9876543214",
+      "course": "Java",
+      "status": "active"
+    },
+    {
+      "id": "6",
+      "name": "Meera Iyer",
+      "email": "meera@gmail.com",
+      "phone": "9876543215",
+      "course": "React",
+      "status": "active"
+    },
+    {
+      "id": "7",
+      "name": "Kevin Thomas",
+      "email": "kevin@gmail.com",
+      "phone": "9876543216",
+      "course": "Node.js",
+      "status": "blocked"
+    },
+    {
+      "id": "8",
+      "name": "Sneha Jose",
+      "email": "sneha@gmail.com",
+      "phone": "9876543217",
+      "course": "Python",
+      "status": "active"
+    }
+  ],
+  "courses": [
+    {
+      "id": "1",
+      "name": "React"
+    },
+    {
+      "id": "2",
+      "name": "Node.js"
+    },
+    {
+      "id": "3",
+      "name": "Python"
+    },
+    {
+      "id": "4",
+      "name": "Java"
+    },
+    {
+      "id": "5",
+      "name": "JavaScript"
+    },
+    {
+      "id": "6",
+      "name": "DevOps"
+    }
+  ]
+}
